@@ -31,7 +31,7 @@
     }
   },
   "devDependencies": {
-    "@vscode/vsce": "^2.21.0",
+    "@vscode/vsce": "^4.1.1",
     "axios": "^1.6.0",
     "adm-zip": "^0.5.10"
   },
