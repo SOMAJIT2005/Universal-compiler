@@ -33,7 +33,7 @@
   "devDependencies": {
     "@vscode/vsce": "^2.21.0",
     "axios": "^1.6.0",
-    "adm-zip": "^0.5.10"
+    "adm-zip": "^0.6.1"
   },
   "scripts": {
     "test": "node --test test/runner.test.js test/extension.test.js test/bundle.test.js",
