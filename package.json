@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@vscode/vsce": "^2.21.0",
-    "axios": "^1.6.0",
+    "axios": "^1.22.0",
     "adm-zip": "^0.5.10"
   },
   "scripts": {
